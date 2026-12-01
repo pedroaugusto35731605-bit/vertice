@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Vértice · Comunidade no Discord</title>
+  <meta name="description" content="Comunidade brasileira no Discord com níveis, missões diárias, eventos, sorteios e atendimento de verdade.">
+  <meta property="og:title" content="Vértice · Comunidade no Discord">
+  <meta property="og:description" content="Conversas, jogos, eventos e um bot feito só para esta comunidade.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#efedfb">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="top">
+    <a class="brand" href="./"><img src="logo.svg" alt="" width="30" height="30"> Vértice</a>
+    <nav aria-label="Principal"><a href="#niveis">Níveis</a><a href="#recursos">Recursos</a><a href="#entrar">Como entrar</a><a href="regras.html">Regras</a></nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="niveis">
+      <div class="intro">
+        <h1>Cada conversa lapida o seu cristal.</h1>
+        <p>Vértice é uma comunidade brasileira no Discord. Você conversa, joga, participa de eventos e evolui por quatro formas até o Ápice.</p>
+        <p><a class="cta" data-invite href="#entrar">Entrar no Discord</a></p>
+      </div>
+      <figure class="crystal">
+        <svg viewBox="0 0 320 400" role="img" aria-labelledby="cristal-desc">
+          <title id="cristal-desc">Cristal que ganha faces conforme o nível escolhido</title>
+          <g id="facetas">
+            <polygon data-at="1" points="160,20 60,120 160,120"/><polygon data-at="5" points="160,20 260,120 160,120"/>
+            <polygon data-at="10" points="60,120 160,120 110,240"/><polygon data-at="15" points="260,120 160,120 210,240"/>
+            <polygon data-at="20" points="160,120 110,240 210,240"/><polygon data-at="25" points="60,120 110,240 20,190"/>
+            <polygon data-at="30" points="260,120 210,240 300,190"/><polygon data-at="35" points="20,190 110,240 160,380"/>
+            <polygon data-at="40" points="300,190 210,240 160,380"/><polygon data-at="50" points="110,240 210,240 160,380"/>
+          </g>
+        </svg>
+        <figcaption>
+          <label for="nivel">Arraste para ver cada nível</label>
+          <input id="nivel" type="range" min="1" max="50" value="15">
+          <p class="readout" aria-live="polite"><b id="forma">Face</b> <span>nível <output id="n" for="nivel">15</output></span></p>
+          <p class="small" id="xp"></p>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="block" id="recursos">
+      <h2>O que você encontra</h2>
+      <div class="features">
+        <article class="wide"><h3>Progresso que vem da participação</h3><p>Mensagens e chamadas rendem XP, com limites que tornam spam inútil. Três missões novas por dia, 15 conquistas e reputação dada por outros membros.</p><ul class="cmds"><li><code>/perfil</code></li><li><code>/missoes</code></li><li><code>/rank</code></li><li><code>/rep</code></li></ul></article>
+        <article><h3>Facetas ◆</h3><p>A moeda da comunidade. Ganhe por dia, por nível e por missão, e troque na loja por cargos, títulos e itens. Não tem valor em dinheiro.</p><ul class="cmds"><li><code>/diario</code></li><li><code>/loja</code></li></ul></article>
+        <article><h3>Sua voz conta</h3><p>Sugestões com votação e debate, enquetes, sorteios com resultado público e agenda de eventos.</p><ul class="cmds"><li><code>/sugerir</code></li><li><code>/evento agenda</code></li></ul></article>
+        <article class="wide"><h3>Proteção e atendimento</h3><p>O bot barra golpes, spam e invasões. Precisa da equipe? Abra um ticket em tópico privado ou use a denúncia sigilosa, vista só por moderação e direção.</p><ul class="cmds"><li><code>/denunciar</code></li><li><code>/ajuda</code></li></ul></article>
+      </div>
+    </section>
+
+    <section class="block join" id="entrar">
+      <div>
+        <h2>Como entrar</h2>
+        <ol>
+          <li><b>Abra o convite</b> e entre com sua conta do Discord.</li>
+          <li><b>Leia as <a href="regras.html">regras</a></b> e clique em “Li e concordo” no canal de verificação.</li>
+          <li><b>Escolha seus avisos</b> e use <code>/ajuda</code> para ver tudo.</li>
+        </ol>
+        <p class="small">Para evitar invasões, contas com menos de 24 horas precisam esperar para se verificar.</p>
+      </div>
+      <p><a class="cta" data-invite href="#entrar">Entrar no Discord</a></p>
+    </section>
+  </main>
+
+  <footer><span>Vértice, uma comunidade independente. Sem vínculo com o Discord Inc.</span> <a href="regras.html">Regras e privacidade</a></footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
